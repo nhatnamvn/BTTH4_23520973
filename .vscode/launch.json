@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Chạy Shop Giày",
+            "request": "launch",
+            "mainClass": "App",
+            "vmArgs": "-Djava.library.path=./lib --module-path ./lib --add-modules javafx.controls,javafx.fxml"
+        }
+    ]
+}
